@@ -1,0 +1,376 @@
+{
+ "randomisation": {
+  "SRM (50/50 expected)": {
+   "free": 21098,
+   "control": 20902,
+   "p": 0.33887923920748797
+  },
+  "City mix (chi-square)": {
+   "p": 0.4924894781041237,
+   "table": {
+    "control": {
+     "Bengaluru": 7119,
+     "Gurugram": 3798,
+     "Hyderabad": 3731,
+     "Mumbai": 6254
+    },
+    "free_delivery": {
+     "Bengaluru": 7255,
+     "Gurugram": 3729,
+     "Hyderabad": 3727,
+     "Mumbai": 6387
+    }
+   }
+  },
+  "Customer tenure at launch (days)": {
+   "free_mean": 253.61716750402883,
+   "control_mean": 256.56879724428285,
+   "smd": -0.02554993072266113,
+   "p": 0.008847049709197698
+  },
+  "Pre-launch orders per user (8 wks)": {
+   "free_mean": 3.40757417764717,
+   "control_mean": 3.4141230504257964,
+   "smd": -0.002149467801319628,
+   "p": 0.8256813902954211
+  },
+  "Pre-launch GMV per user": {
+   "free_mean": 1961.7794449710875,
+   "control_mean": 1972.910631996938,
+   "smd": -0.006073728251828266,
+   "p": 0.5337231001392788
+  },
+  "Pre-launch AOV": {
+   "free_mean": 575.8483747705341,
+   "control_mean": 578.2890055377226,
+   "smd": -0.014641225667616291,
+   "p": 0.13354453101386485
+  }
+ },
+ "effects": [
+  {
+   "metric": "Night orders per assigned user (frequency)",
+   "free": 0.74670584889563,
+   "control": 0.6501291742416994,
+   "diff": 0.0965766746539306,
+   "diff_ci": [
+    0.06696033469292803,
+    0.12619301461493318
+   ],
+   "lift_pct": 14.854997818945147,
+   "lift_ci_pct": [
+    10.18268309533592,
+    19.883389531633867
+   ],
+   "p": 1.6609750493178342e-10
+  },
+  {
+   "metric": "Night conversion (share of users with >=1 night order)",
+   "free": 0.21528106929566784,
+   "control": 0.2117500717634676,
+   "diff": 0.0035309975322002363,
+   "diff_ci": [
+    -0.004307193715275033,
+    0.011369188779675505
+   ],
+   "lift_pct": 1.6675307369645065,
+   "lift_ci_pct": [
+    -1.9587493815980506,
+    5.516768787597505
+   ],
+   "p": 0.3772794577213896
+  },
+  {
+   "metric": "Night orders per CONVERTING user (conditional, descriptive)",
+   "free": 3.468516072214883,
+   "control": 3.070266606416629,
+   "diff": 0.39824946579825404,
+   "diff_ci": [
+    NaN,
+    NaN
+   ],
+   "lift_pct": 12.971168854390115,
+   "lift_ci_pct": [
+    NaN,
+    NaN
+   ],
+   "p": 2.171146144308199e-29
+  },
+  {
+   "metric": "Night AOV (GMV per order, user-clustered bootstrap)",
+   "free": 475.53594071346964,
+   "control": 474.54272205460296,
+   "diff": 0.9932186588666809,
+   "diff_ci": [
+    -4.167998851626628,
+    6.186278259560534
+   ],
+   "lift_pct": 0.20930015627811382,
+   "lift_ci_pct": [
+    -0.8695939184118364,
+    1.3116581250777462
+   ],
+   "p": 0.7181
+  },
+  {
+   "metric": "Night variable margin per assigned user (INR; excl. fixed store cost)",
+   "free": 27.821053189875816,
+   "control": 40.2984398717826,
+   "diff": -12.477386681906783,
+   "diff_ci": [
+    -14.155426942734978,
+    -10.799346421078587
+   ],
+   "lift_pct": -30.96245592039305,
+   "lift_ci_pct": [
+    -34.30026289583758,
+    -27.641380104873324
+   ],
+   "p": 5.50278393640362e-48
+  },
+  {
+   "metric": "Night GMV per assigned user (INR)",
+   "free": 355.0854682908333,
+   "control": 308.5140680317673,
+   "diff": 46.571400259066024,
+   "diff_ci": [
+    32.03071766283324,
+    61.11208285529881
+   ],
+   "lift_pct": 15.095389508873435,
+   "lift_ci_pct": [
+    10.195041254408492,
+    20.136740327141123
+   ],
+   "p": 3.4732845146968095e-10
+  },
+  {
+   "metric": "DAY orders per assigned user (spill-over / cannibalisation)",
+   "free": 3.4539292823964356,
+   "control": 3.421299397186872,
+   "diff": 0.03262988520956345,
+   "diff_ci": [
+    -0.025976934204082834,
+    0.09123670462320974
+   ],
+   "lift_pct": 0.9537278507806946,
+   "lift_ci_pct": [
+    -0.7380659052847782,
+    2.604955746076082
+   ],
+   "p": 0.2751700305902763
+  }
+ ],
+ "margin_per_order_by_group": {
+  "free_delivery": {
+   "orders": 15754,
+   "var_margin_per_order": 37.25838391519614,
+   "net_rev_per_order": 102.25838391519615,
+   "fee_per_order": 0.0
+  },
+  "control": {
+   "orders": 13589,
+   "var_margin_per_order": 61.985281492383535,
+   "net_rev_per_order": 126.98528149238354,
+   "fee_per_order": 25.0
+  }
+ },
+ "weekly": [
+  {
+   "wk": 1,
+   "control": 1659,
+   "free_delivery": 2287,
+   "opu_free": 0.10839890036970329,
+   "opu_ctrl": 0.07937039517749497,
+   "lift_pct": 36.57346687929706,
+   "lift_lo": 27.145923781613558,
+   "lift_hi": 46.69292975757922
+  },
+  {
+   "wk": 2,
+   "control": 1649,
+   "free_delivery": 2117,
+   "opu_free": 0.10034126457484122,
+   "opu_ctrl": 0.07889197206008994,
+   "lift_pct": 27.188181451990978,
+   "lift_lo": 18.087755876616185,
+   "lift_hi": 36.65731134300489
+  },
+  {
+   "wk": 3,
+   "control": 1779,
+   "free_delivery": 2012,
+   "opu_free": 0.09536448952507347,
+   "opu_ctrl": 0.08511147258635537,
+   "lift_pct": 12.046574483028971,
+   "lift_lo": 3.43567235442271,
+   "lift_hi": 20.81934091018581
+  },
+  {
+   "wk": 4,
+   "control": 1652,
+   "free_delivery": 1908,
+   "opu_free": 0.09043511233292255,
+   "opu_ctrl": 0.07903549899531145,
+   "lift_pct": 14.423409078858773,
+   "lift_lo": 6.73996877831763,
+   "lift_hi": 23.35988299772869
+  },
+  {
+   "wk": 5,
+   "control": 1675,
+   "free_delivery": 1863,
+   "opu_free": 0.08830220874016495,
+   "opu_ctrl": 0.08013587216534303,
+   "lift_pct": 10.190612960413592,
+   "lift_lo": 2.304976572047498,
+   "lift_hi": 18.906470174559047
+  },
+  {
+   "wk": 6,
+   "control": 1703,
+   "free_delivery": 1934,
+   "opu_free": 0.09166745663096028,
+   "opu_ctrl": 0.08147545689407712,
+   "lift_pct": 12.509288226678317,
+   "lift_lo": 3.9958943089700356,
+   "lift_hi": 21.445641139475377
+  },
+  {
+   "wk": 7,
+   "control": 1711,
+   "free_delivery": 1856,
+   "opu_free": 0.08797042373684709,
+   "opu_ctrl": 0.08185819538800115,
+   "lift_pct": 7.46684961704136,
+   "lift_lo": -0.30771138812285215,
+   "lift_hi": 16.11674955564755
+  },
+  {
+   "wk": 8,
+   "control": 1761,
+   "free_delivery": 1777,
+   "opu_free": 0.08422599298511707,
+   "opu_ctrl": 0.08425031097502632,
+   "lift_pct": -0.02886397643856453,
+   "lift_lo": -7.519670260143297,
+   "lift_hi": 7.578526385555291
+  }
+ ],
+ "first_night_order_by_week": [
+  {
+   "wk": 1,
+   "control": 1382,
+   "free_delivery": 1809
+  },
+  {
+   "wk": 2,
+   "control": 979,
+   "free_delivery": 1063
+  },
+  {
+   "wk": 3,
+   "control": 735,
+   "free_delivery": 658
+  },
+  {
+   "wk": 4,
+   "control": 474,
+   "free_delivery": 396
+  },
+  {
+   "wk": 5,
+   "control": 362,
+   "free_delivery": 240
+  },
+  {
+   "wk": 6,
+   "control": 233,
+   "free_delivery": 173
+  },
+  {
+   "wk": 7,
+   "control": 160,
+   "free_delivery": 129
+  },
+  {
+   "wk": 8,
+   "control": 101,
+   "free_delivery": 74
+  }
+ ],
+ "trend_regression": {
+  "trt_week1_effect": 0.02725805280345245,
+  "trt_x_week": -0.00337465966038933,
+  "trt_x_week_ci": [
+   -0.004253899145467312,
+   -0.0024954201753113474
+  ],
+  "trt_x_week_p": 5.3676753136370784e-14,
+  "control_weekly_mean": 0.08126614678021242
+ },
+ "windows": [
+  {
+   "window": "Weeks 1-2",
+   "free": 0.2087401649445445,
+   "control": 0.1582623672375849,
+   "lift_pct": 31.895009905407168,
+   "lift_ci_pct": [
+    25.226161741013357,
+    38.563858069801
+   ],
+   "p": 7.325689609984031e-21
+  },
+  {
+   "window": "Weeks 3-4",
+   "free": 0.18579960185799602,
+   "control": 0.16414697158166683,
+   "lift_pct": 13.191001982973848,
+   "lift_ci_pct": [
+    7.032212215226234,
+    19.349791750721458
+   ],
+   "p": 2.6988556452630508e-05
+  },
+  {
+   "window": "Weeks 5-6",
+   "free": 0.17996966537112521,
+   "control": 0.16161132905942016,
+   "lift_pct": 11.359560260132007,
+   "lift_ci_pct": [
+    5.209525134596165,
+    17.50959538566784
+   ],
+   "p": 0.0002946524473848305
+  },
+  {
+   "window": "Weeks 7-8",
+   "free": 0.17219641672196417,
+   "control": 0.16610850636302746,
+   "lift_pct": 3.6650202281824695,
+   "lift_ci_pct": [
+    -2.302654561710967,
+    9.632695018075902
+   ],
+   "p": 0.22870265352732688
+  },
+  {
+   "window": "Weeks 5-8 (steady state)",
+   "free": 0.3521660820930894,
+   "control": 0.3277198354224476,
+   "lift_pct": 7.459495589923448,
+   "lift_ci_pct": [
+    2.441120298076541,
+    12.477870881770333
+   ],
+   "p": 0.0035768768544133705
+  }
+ ],
+ "breakeven": {
+  "var_margin_control_per_order": 61.985281492383535,
+  "var_margin_free_per_order": 37.25838391519614,
+  "lift_needed_to_break_even_on_variable_margin_pct": 66.36599599560817,
+  "observed_pooled_lift_pct": 14.854997818945147,
+  "steady_state_lift_pct": 7.459495589923448
+ }
+}

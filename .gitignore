@@ -1,0 +1,4 @@
+data/raw/orders.csv
+__pycache__/
+.streamlit/secrets.toml
+report/*.html

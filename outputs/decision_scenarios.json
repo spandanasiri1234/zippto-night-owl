@@ -1,0 +1,67 @@
+[
+ {
+  "city": "Bengaluru",
+  "status_quo": -17815.72279999999,
+  "fee25_for_all": 75430.20366697572,
+  "free_for_all_8wk_avg": -109313.68979082012,
+  "free_for_all_steady_state": -139646.83041143505,
+  "fee25_for_all_steady_state": 77552.52737493138,
+  "shut_nights": 0.0,
+  "orders_status_quo": 10070,
+  "orders_fee25": 9552.380109565951,
+  "orders_free": 10577.916747070985,
+  "best_option": "fee25_for_all"
+ },
+ {
+  "city": "Mumbai",
+  "status_quo": -84421.58059999999,
+  "fee25_for_all": -6085.745862136246,
+  "free_for_all_8wk_avg": -161126.18533627677,
+  "free_for_all_steady_state": -175849.189451931,
+  "fee25_for_all_steady_state": 2301.4326545190415,
+  "shut_nights": 0.0,
+  "orders_status_quo": 8973,
+  "orders_fee25": 8220.49040614007,
+  "orders_free": 9709.8396743385,
+  "best_option": "shut_nights"
+ },
+ {
+  "city": "Gurugram",
+  "status_quo": -265379.9518,
+  "fee25_for_all": -226502.27529715642,
+  "free_for_all_8wk_avg": -304977.00606596936,
+  "free_for_all_steady_state": -312932.18593453115,
+  "fee25_for_all_steady_state": -226139.13350507733,
+  "shut_nights": 0.0,
+  "orders_status_quo": 5239,
+  "orders_fee25": 4726.670616113744,
+  "orders_free": 5760.80933226066,
+  "best_option": "shut_nights"
+ },
+ {
+  "city": "Hyderabad",
+  "status_quo": -263896.1744,
+  "fee25_for_all": -210871.09879496112,
+  "free_for_all_8wk_avg": -316978.1591283069,
+  "free_for_all_steady_state": -330640.90748217504,
+  "fee25_for_all_steady_state": -207835.3990323174,
+  "shut_nights": 0.0,
+  "orders_status_quo": 5061,
+  "orders_fee25": 4809.420530688823,
+  "orders_free": 5312.849476790985,
+  "best_option": "shut_nights"
+ },
+ {
+  "city": "Total",
+  "status_quo": -631513.4295999999,
+  "fee25_for_all": -368028.91628727806,
+  "free_for_all_8wk_avg": -892395.0403213731,
+  "free_for_all_steady_state": -959069.1132800722,
+  "fee25_for_all_steady_state": -354120.5725079443,
+  "shut_nights": 0.0,
+  "orders_status_quo": 29343.0,
+  "orders_fee25": 27308.96166250859,
+  "orders_free": 31361.415230461134,
+  "best_option": "shut_nights"
+ }
+]

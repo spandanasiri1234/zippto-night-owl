@@ -1,0 +1,21 @@
+step,n
+Raw rows loaded,340249
+"Rows stamped in UTC (legacy_pos, trailing Z)",102224
+Raw rows with non-canonical city spelling,102359
+Distinct raw city spellings,13
+"Refund rows (negative gmv, order_id ends -R) before dedup",10128
+Duplicate rows removed (total),3702
+  of which order rows,3579
+  of which refund rows,123
+Rows after dedup,336547
+Test orders removed (after dedup),900
+Test orders in raw (incl. duplicates),917
+"Refund rows kept (separate table, linked to parent)",10005
+Cancelled orders removed,8661
+Clean delivered orders,316981
+Orders with a refund,10005
+Refund rows whose parent order is missing,0
+Refund timestamps that would flip night/day if not attributed to parent,4303
+Night orders mis-bucketed if UTC rows were read as IST (clean rows),15484
+Delivered orders with missing delivered_minutes,0
+Orders whose store city != order city (after fix),0

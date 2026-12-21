@@ -1,0 +1,11 @@
+duckdb>=1.0
+pandas>=2.1
+pyarrow>=14
+numpy
+scipy
+statsmodels
+matplotlib
+plotly
+streamlit>=1.50
+anthropic
+reportlab
