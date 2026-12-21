@@ -10,7 +10,7 @@ Round 2 solution (Data Analyst, Gen AI). **Answer in one line:** night orders lo
 | Unit economics (M2) | report section 3, `outputs/cm_by_hour_band_city.csv` |
 | 12 answers + queries (M3) | `report/ANSWER_TABLE.md`, `sql/02_answers.sql`, `outputs/answers.json` |
 | Experiment readout (M4) | report section 5, `src/experiment.py`, `outputs/experiment_results.json` |
-| Dashboard (M5) | `dashboard/app.py` (Streamlit) , live link: **ADD YOUR STREAMLIT URL HERE** |
+| Dashboard (M5) | `dashboard/app.py` (Streamlit), live link: https://your-app-name.streamlit.app |
 | AI judgment (M7) | report section 8 |
 | Bonus | forecast `outputs/night_demand_forecast_4w.csv`; day-demand check (report s.7); "Ask the data" tab in the dashboard |
 
